@@ -152,8 +152,10 @@ namespace dxvk {
     VkExtensionProperties nvRawAccessChains                 = vk::makeExtension(VK_NV_RAW_ACCESS_CHAINS_EXTENSION_NAME);
     VkExtensionProperties nvxBinaryImport                   = vk::makeExtension(VK_NVX_BINARY_IMPORT_EXTENSION_NAME);
     VkExtensionProperties nvxImageViewHandle                = vk::makeExtension(VK_NVX_IMAGE_VIEW_HANDLE_EXTENSION_NAME);
+    //needed for IPC
+    VkExtensionProperties khrExtenralMemoryFd               = vk::makeExtension(VK_KHR_EXTERNAL_MEMORY_FD_EXTENSION_NAME);
+    VkExtensionProperties khrDedicatedAllocation            = vk::makeExtension(VK_KHR_DEDICATED_ALLOCATION_EXTENSION_NAME);
   };
-
 
   /**
    * \brief Queue family and index
